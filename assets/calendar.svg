@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 158" fill="none" stroke="#b95120" stroke-width="1.5" stroke-linejoin="round">
+<title>A calendar of upcoming competitions</title>
+<defs><pattern width="14" height="14" id="dots" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r=".68" fill="#b95120" opacity=".19" stroke="none"/></pattern></defs>
+<path d="M0 0H360V158H0Z" fill="#fcf0e5" stroke="none"/><path d="M0 0H360V158H0Z" fill="url(#dots)" stroke="none"/>
+<g transform="translate(120 30)">
+<rect width="128" height="91" rx="6" transform="rotate(12 64 45)" fill="#ffd2a6" stroke-opacity=".65"/>
+<rect width="128" height="91" rx="6" transform="rotate(-8 64 45)" fill="#ffdfbc"/>
+<rect width="128" height="94" rx="6" fill="#fffaf3"/>
+<path d="M0 23V6Q0 0 6 0H122Q128 0 128 6V23Z" fill="#f58a49"/>
+<path d="M24 -6V7M104 -6V7" stroke-linecap="round" stroke-width="5"/>
+<rect x="14" y="33" width="14" height="11" rx="2" stroke="none" fill="#f6d8bf"/>
+<rect x="35" y="33" width="14" height="11" rx="2" stroke="none" fill="#f6d8bf"/>
+<rect x="56" y="33" width="14" height="11" rx="2" stroke="none" fill="#f6d8bf"/>
+<rect x="77" y="33" width="14" height="11" rx="2" stroke="none" fill="#ef8c52"/>
+<rect x="98" y="33" width="14" height="11" rx="2" stroke="none" fill="#f6d8bf"/>
+<rect x="14" y="52" width="14" height="11" rx="2" stroke="none" fill="#f6d8bf"/>
+<rect x="35" y="52" width="14" height="11" rx="2" stroke="none" fill="#ef8c52"/>
+<rect x="56" y="52" width="14" height="11" rx="2" stroke="none" fill="#f6d8bf"/>
+<rect x="77" y="52" width="14" height="11" rx="2" stroke="none" fill="#f6d8bf"/>
+<rect x="98" y="52" width="14" height="11" rx="2" stroke="none" fill="#f6d8bf"/>
+<rect x="14" y="71" width="14" height="11" rx="2" stroke="none" fill="#ef8c52"/>
+<rect x="35" y="71" width="14" height="11" rx="2" stroke="none" fill="#f6d8bf"/>
+<rect x="56" y="71" width="14" height="11" rx="2" stroke="none" fill="#f6d8bf"/>
+<rect x="77" y="71" width="14" height="11" rx="2" stroke="none" fill="#f6d8bf"/>
+<rect x="98" y="71" width="14" height="11" rx="2" stroke="none" fill="#f6d8bf"/>
+<circle cx="111" cy="80" r="19" fill="#c95822"/>
+<path d="m102 80 6 6 12-13" stroke="white" stroke-linecap="round" stroke-width="3"/>
+</g>
+</svg>

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Zhehan Lin — Projects and Blog</title>
+  <meta name="author" content="Zhehan Lin">
+  <meta name="description" content="Zhehan Lin, student at Central South University and the University of Dundee. Projects and notes on computer vision and graph algorithms.">
+  <link rel="canonical" href="https://nebulaxplorer-lin.github.io/">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Person",
+    "name":"Zhehan Lin",
+    "url":"https://nebulaxplorer-lin.github.io/",
+    "email":"2717301@dundee.ac.uk",
+    "sameAs":["https://github.com/NebulaXplorer-Lin"],
+    "affiliation":[
+      {"@type":"CollegeOrUniversity","name":"Central South University"},
+      {"@type":"CollegeOrUniversity","name":"University of Dundee"}
+    ]
+  }
+  </script>
+  <script defer src="home.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#top" aria-label="Zhehan Lin home"><img src="assets/mark.svg" alt="" width="38" height="38"> <span>Zhehan Lin</span></a>
+      <nav aria-label="Main">
+        <a href="#about" aria-current="location">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#blog">Blog</a>
+        <a class="github" href="https://github.com/NebulaXplorer-Lin" aria-label="GitHub profile"><svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.23c-3.34.73-4.04-1.42-4.04-1.42-.54-1.4-1.33-1.77-1.33-1.77-1.09-.74.08-.73.08-.73 1.21.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49.99.1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.94 0-1.31.47-2.39 1.24-3.23-.13-.31-.54-1.53.12-3.18 0 0 1.01-.32 3.3 1.23A11.57 11.57 0 0 1 12 6.26c1.02 0 2.04.14 3 .41 2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.25 2.87.12 3.18a4.61 4.61 0 0 1 1.24 3.23c0 4.62-2.81 5.63-5.49 5.93.43.37.82 1.1.82 2.22v3.31c0 .32.22.69.83.58A12 12 0 0 0 12 .5Z"/></svg></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero" id="about" aria-labelledby="name">
+      <div class="bio">
+        <h1 id="name">Zhehan Lin<span>.</span></h1>
+        <div class="schools">
+          <a href="https://en.csu.edu.cn/">Central South University</a>
+          <a href="https://www.dundee.ac.uk/">University of Dundee</a>
+        </div>
+        <p>I’m a student interested in computer vision and graph algorithms. I write about the projects I build, from tracking a table tennis ball to finding connections in a social network.</p>
+        <div class="contact">
+          <a id="email" href="mailto:2717301@dundee.ac.uk"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg>2717301@dundee.ac.uk</a>
+          <button id="copy" type="button" aria-label="Copy email address" title="Copy email address" hidden><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15.5 5V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10.5a1 1 0 0 0 1 1h1"/></svg></button>
+          <span role="status"></span>
+        </div>
+      </div>
+      <img class="hero-art" width="560" height="344" src="assets/bounce.svg" alt="Illustration of a ball’s trajectory over a table tennis net, with the bounce marked on the far side.">
+    </section>
+    <section id="projects" class="block" aria-labelledby="project-heading">
+      <div class="heading">
+        <h2 id="project-heading">Selected projects</h2>
+        <a class="out" href="https://github.com/NebulaXplorer-Lin?tab=repositories">All repositories</a>
+      </div>
+      <div class="projects">
+        <a href="https://github.com/NebulaXplorer-Lin/table-tennis-multi-angle-landing-detection" class="project">
+          <img src="assets/tracking.svg" alt="" width="360" height="158">
+          <h3 class="out">Table Tennis Bounce Detection</h3>
+          <p>Finding the frame and location of a bounce from video taken at different angles.</p>
+          <small>Python <span>·</span> PyTorch</small>
+        </a>
+        <a href="https://github.com/NebulaXplorer-Lin/buongiorno" class="project">
+          <img src="assets/graph.svg" alt="" width="360" height="158">
+          <h3 class="out">Buongiorno</h3>
+          <p>A desktop social network that uses mutual friends to suggest new connections.</p>
+          <small>Java <span>·</span> JavaFX</small>
+        </a>
+        <a href="https://github.com/NebulaXplorer-Lin/competition_in_college" class="project">
+          <img src="assets/calendar.svg" alt="" width="360" height="158">
+          <h3 class="out">Competition Radar</h3>
+          <p>A searchable calendar for tracking campus competitions and registration deadlines.</p>
+          <small>TypeScript <span>·</span> React</small>
+        </a>
+      </div>
+    </section>
+    <section id="blog" class="block" aria-labelledby="blog-heading">
+      <h2 id="blog-heading">Blog</h2>
+      <a href="bounce.html" class="post">
+        <time datetime="2026-12-29">Dec 29, 2026</time>
+        <h3>What three training runs tell us about bounce detection</h3>
+        <span>Computer Vision</span>
+      </a>
+      <a href="friends.html" class="post">
+        <time datetime="2026-12-29">Dec 29, 2026</time>
+        <h3>How to recommend friends in two hops</h3>
+        <span>Graph Algorithms</span>
+      </a>
+    </section>
+  </main>
+  <footer class="wrap"><span>© 2026 Zhehan Lin</span><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 158" fill="none" stroke="#2857bf" stroke-width="1.5" stroke-linejoin="round">
+<title>Tracking the ball across video frames</title>
+<defs><pattern width="14" height="14" id="dots" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r=".68" fill="#2857bf" opacity=".19" stroke="none"/></pattern></defs>
+<path d="M0 0H360V158H0Z" fill="#e9f0fc" stroke="none"/><path d="M0 0H360V158H0Z" fill="url(#dots)" stroke="none"/>
+<g transform="translate(90 36)">
+<rect width="154" height="90" x="-26" y="9" rx="5" fill="#dae7ff" stroke-opacity=".38"/>
+<rect width="154" height="90" x="-13" rx="5" fill="#c3d8fe" stroke-opacity=".7"/>
+<rect width="154" height="90" y="-9" rx="5" fill="#fff"/>
+<path d="M8 66 95 35 146 53 59 77Z" fill="#a5c1fc" stroke-width="1"/>
+<path d="M34 70 119 44M54 50V39L100 56V66" stroke-width="1"/>
+<path d="M8 54Q53 -23 125 53Q151 13 199 11" stroke-dasharray="4 4"/>
+<g stroke="white" fill="#3c70dd"><circle cx="14" cy="44.8" r="3"/><circle cx="29" cy="26.8" r="3.7"/><circle cx="46" cy="17.1" r="4.3"/><circle cx="65" cy="16.3" r="5"/></g>
+<g transform="translate(85 23)"><circle r="8" fill="#fa7d35" stroke="#f76a22"/><path d="M-15 -7v-8h8m14 0h8v8m0 14v8h-8m-14 0h-8v-8" stroke-width="2.1"/></g>
+</g>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 344" fill="none">
+<title>A table tennis ball crossing a net and bouncing on the far side</title>
+<defs>
+  <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r=".85" fill="#acb9d2"/></pattern>
+  <pattern id="surface" width="32" height="32" patternTransform="matrix(1 -.43 .96 .49 28 188)" patternUnits="userSpaceOnUse"><path d="M0 32V0H32" stroke="#c6e6ff" stroke-opacity=".25" stroke-width=".9"/></pattern>
+  <pattern id="net" width="4" height="4" patternTransform="matrix(1 .49 0 1 181 85)" patternUnits="userSpaceOnUse"><path d="M0 4V0H4" stroke="#0c2654" stroke-width="1.3"/></pattern>
+  <linearGradient id="paint" x1="0%" x2="100%" y1="100%" y2="0%"><stop stop-color="#1740a1"/><stop offset=".54" stop-color="#285dd0"/><stop offset="1" stop-color="#628cec"/></linearGradient>
+  <linearGradient id="side"><stop stop-color="#071b44"/><stop offset="1" stop-color="#183f94"/></linearGradient>
+  <radialGradient id="sphere" cx=".3" cy=".23" r=".83"><stop stop-color="#ffcb82"/><stop offset=".4" stop-color="#ff943d"/><stop offset=".8" stop-color="#fa671f"/><stop offset="1" stop-color="#d44c19"/></radialGradient>
+  <filter id="blur" x="-20%" y="-100%" width="140%" height="300%"><feGaussianBlur stdDeviation="9"/></filter>
+  <path id="top" d="M28 192 346 57 530 147 212 292Z"/>
+  <path id="flight" d="M103 205 Q259 -121 389 158 Q460 10 539 82"/>
+</defs>
+<rect x="5" y="4" width="550" height="332" fill="url(#grid)" opacity=".58"/>
+<g stroke="#92a1be" stroke-width="1">
+  <path d="M18 24h12m-6-6v12M530 24h12m-6-6v12M18 312h12m-6-6v12M530 312h12m-6-6v12"/>
+  <path d="M8 200 378 43M4 179 247 311M313 41 554 159M172 310 552 137M187 124.5V52M371 219.5v65M28 192v67M212 292v34M530 147v78" stroke-dasharray="3 5"/>
+</g>
+<path d="M45 216 345 88 518 175 216 316Z" fill="#1c396c" opacity=".15" filter="url(#blur)"/>
+<path d="M28 192v10l184 101v-11z" fill="#10244e"/>
+<path d="M212 292v11l318-146v-10z" fill="url(#side)"/>
+<use href="#top" fill="url(#paint)"/><use href="#top" fill="url(#surface)"/>
+<use href="#top" stroke="#183f91" stroke-width="1.1" stroke-linejoin="round"/>
+<path d="M35 192 346 60 523 147 212 288Z" stroke="#f9fcff" stroke-width="2.5"/>
+<path d="M120 242 438 102" stroke="#f7faff" stroke-width="1.6"/>
+<path d="m187 124.5 184 95-18 7.8-184-94.7z" fill="#091f5c" opacity=".22"/>
+<g stroke="#142f5f" stroke-linejoin="round">
+  <path d="M179 121V81l200 103v40Z" fill="#e2ebfc" fill-opacity=".55"/>
+  <path d="M179 121V81l200 103v40Z" fill="url(#net)"/>
+  <path d="M179 81l200 103" stroke-width="4"/>
+  <path d="M179 81l200 103" stroke="#fff" stroke-width="2.5"/>
+  <path d="M179 78v45m200 58v46" stroke-width="5"/>
+  <path d="M178 78v44m200 59v46" stroke="#94b2ed" stroke-width="1.2"/>
+  <path d="M175 121l12 6m182 95 13 6v7l-9 4" stroke-width="4"/>
+</g>
+<g stroke="white">
+  <ellipse cx="389" cy="158" rx="24" ry="10.8" stroke-dasharray="3 3"/>
+  <ellipse cx="389" cy="158" rx="15" ry="6.8" stroke-width="1.6"/>
+  <ellipse cx="389" cy="158" rx="6" ry="3" fill="#ff782c"/>
+  <ellipse cx="103" cy="205" rx="10" ry="4.6"/>
+  <path d="M103 205 389 158" stroke-dasharray="3 5" opacity=".6"/>
+</g>
+<use href="#flight" stroke="#fff" stroke-width="4" opacity=".75"/>
+<use href="#flight" stroke="#e96021" stroke-width="2.4" stroke-dasharray="5 6" stroke-linecap="round"/>
+<g fill="#ff782b" stroke="#fff" stroke-width="1.2">
+  <circle cx="121.63" cy="168.06" r="3.4" fill-opacity="0.55"/>
+  <circle cx="146.17" cy="125.58" r="3.4" fill-opacity="0.63"/>
+  <circle cx="170.38" cy="90.84" r="4.1" fill-opacity="0.7100000000000001"/>
+  <circle cx="194.26" cy="63.85" r="5.4" fill-opacity="0.79"/>
+  <circle cx="217.81" cy="44.60" r="6.7" fill-opacity="0.8700000000000001"/>
+  <circle cx="241.02" cy="33.10" r="8" fill-opacity="0.9500000000000001"/>
+  <circle cx="286.45" cy="33.32" r="6.7" fill-opacity="1"/>
+  <circle cx="308.66" cy="45.05" r="5.4" fill-opacity="1"/>
+  <circle cx="330.54" cy="64.52" r="4.1" fill-opacity="1"/>
+  <circle cx="352.09" cy="91.74" r="3.4" fill-opacity="1"/>
+  <circle cx="373.31" cy="126.70" r="3.4" fill-opacity="1"/>
+</g>
+<circle cx="264" cy="29.34" r="13" fill="url(#sphere)"/>
+<g fill="#345693" font-family="Georgia,serif" font-size="16" font-style="italic">
+  <path d="M194 55 171 32h-37" fill="none" stroke="#6682b6"/><text x="99" y="36">p(t)</text>
+  <path d="M400 174l41 70h43" fill="none" stroke="#5376ac"/><text x="490" y="249">t₀</text>
+</g>
+</svg>

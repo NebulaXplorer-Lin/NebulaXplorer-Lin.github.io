@@ -1,0 +1,129 @@
+:root {
+  --paper: #fcfbf8;
+  --ink: #16243c;
+  --text: #394962;
+  --quiet: #58677c;
+  --blue: #2453b7;
+  --line: #dcdfe2;
+  --serif: Georgia, "Times New Roman", serif;
+}
+* {box-sizing: border-box}
+html {scroll-padding-top: 86px}
+body {margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.6 "Segoe UI",system-ui,sans-serif}
+.wrap {width: min(86%, 1096px); margin-inline: auto}
+a {text-decoration: none; color: inherit}
+a:hover, button:hover, nav a[aria-current] {color: var(--blue)}
+:focus-visible {outline: 2px solid var(--blue); outline-offset: 4px}
+.skip {position: fixed; top: -100px; left: 5%; z-index: 5; padding: 8px; background: white}
+.skip:focus {top: 10px}
+img {max-width: 100%; height: auto; display: block}
+h1,h2,h3,p {margin: 0}
+h1,h2 {font-family: var(--serif); font-weight: 500; line-height: 1.1}
+h1 {font-size: clamp(62px,6.4vw,92px); letter-spacing: -.048em}
+h1 span {color: var(--blue)}
+h2 {font-size: clamp(32px,3vw,40px); letter-spacing: -.041em}
+h3 {font-size: 19px; letter-spacing: -.025em; font-weight: 600; line-height: 1.35}
+header {border-bottom: 1px solid var(--line); position: sticky; top: 0; background: var(--paper); z-index: 2}
+.bar,.brand,nav,.contact,.contact a,.heading,footer,.out,.post {display:flex; align-items: center}
+.bar,.heading,footer {justify-content: space-between}
+.bar {height: 80px}
+.brand {gap: 11px; font-size: 20px; font-weight: 650; letter-spacing: -.04em}
+nav {gap: clamp(20px,3vw,38px); font-size: 15px; font-weight: 500}
+nav a {position: relative; padding-block: 10px}
+nav a[aria-current]::after {content:""; height: 2px; background: currentColor; position: absolute; left: 0; right: 0; bottom: 3px}
+.github {display: flex; align-items: center; gap: 30px}
+.github::before {content:""; height: 19px; width: 1px; background: var(--line)}
+.hero {display:grid; grid-template-columns: 1fr 1.06fr; gap: 3%; align-items: center; padding: clamp(52px,5vw,80px) 0}
+.hero-art {width: 100%}
+.bio {padding-bottom: 4px}
+.schools {display: flex; flex-wrap: wrap; align-items: center; column-gap: 12px; margin: 14px 0 22px; font-weight: 550; font-size: 17px; letter-spacing: -.015em}
+.schools a + a::before {content:""; display:inline-block; margin: 0 12px 4px 0; border-radius: 100%; width: 4px; height: 4px; background: #768198}
+.bio p {color: var(--text); font-size: 18px; line-height: 1.68; max-width: 47ch}
+.contact {gap: 6px; margin-top: 20px; position: relative}
+.contact a {gap: 10px; color: var(--blue); font-weight: 500}
+.contact a:hover,.schools a:hover {text-decoration: underline; text-underline-offset: 4px}
+.contact svg {stroke: currentColor; fill: none; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round}
+button {cursor: pointer; border:0; background: transparent; color: var(--quiet); padding: 10px}
+button svg {display: block}
+[role="status"] {font-size: 13px; color: var(--blue)}
+.block {border-top: 1px solid var(--line); padding: 42px 0 52px}
+.heading {margin-bottom: 28px; align-items: baseline}
+.out {gap: 8px}
+.out::after,.post::after {content:""; display:inline-block; width: 16px; height: 16px; flex-shrink: 0; background-color: currentColor; mask: url("assets/arrow.svg") center/contain no-repeat}
+.heading a {color: var(--blue); font-size: 15px; font-weight: 500}
+.heading a:hover {text-decoration: underline; text-underline-offset: 4px}
+.projects {display: grid; grid-template-columns: repeat(3,1fr); gap: 28px}
+.project {display: flex; flex-direction: column}
+.project img {width: 100%; border-radius: 10px; margin-bottom: 19px}
+.project h3 {justify-content: space-between}
+.project h3::after {color: var(--quiet); width: 19px; height: 19px}
+.project:hover h3::after {color: var(--blue)}
+.project p {color: var(--text); margin: 8px 0 15px; font-size: 15.5px}
+.project small {margin-top: auto; font: 13px/1.5 Consolas,monospace; color: var(--quiet)}
+.project small span {padding-inline: 4px}
+#blog h2 {margin-bottom: 18px}
+.post {gap: 24px; padding: 24px 0}
+.post + .post {border-top: 1px solid var(--line)}
+.post span,time,footer {font-size: 14px; color: var(--quiet)}
+.post span {margin-left: auto}
+.post::after {transform: rotate(45deg); width: 20px; height: 20px}
+.post time {min-width: 115px}
+footer {padding: 28px 0 40px; border-top: 1px solid var(--line)}
+article {max-width: 700px; margin: 54px auto 86px; font: 20px/1.7 var(--serif); color: var(--ink)}
+article a {color: var(--blue); text-decoration: underline; text-underline-offset: 4px}
+article > a,.byline,table,figcaption {font: 15px/1.55 "Segoe UI",system-ui,sans-serif}
+article > a {text-decoration: none}
+article h1 {font-size: clamp(41px,5vw,60px); letter-spacing: -.044em; margin: 28px 0 16px}
+article h2 {font-size: 31px; margin: 40px 0 18px}
+.byline,figcaption {color: var(--quiet)}
+.byline {margin-bottom: 36px}
+article p {margin-bottom: 20px}
+table {width: 100%; border-collapse: collapse}
+th,td {padding: 11px 5px; text-align: right; border-bottom: 1px solid var(--line); font-variant-numeric: tabular-nums}
+th:first-child,td:first-child {text-align: left}
+figure {margin: 28px 0}
+figcaption {margin-top: 10px;font-size: 14px}
+.next {display: block; margin-top: 52px; padding-top: 24px; border-top: 1px solid var(--line)}
+@media (max-width:1060px) {
+  .wrap {width: 90%}
+  .hero {grid-template-columns: 1.1fr 1fr}
+  .schools {font-size: 15px; column-gap: 8px}
+  .bio p {font-size: 17px}
+  .projects {gap: 20px}
+  .project h3 {font-size: 17px}
+}
+@media (max-width:870px) {
+  .schools {display: grid; margin: 12px 0 16px}
+  .schools a + a::before,.post span {display:none}
+  .contact {margin-top: 12px}
+  [role="status"] {position: absolute; top: 100%; left: 0}
+}
+@media (max-width:730px) {
+  .wrap {width: 88%}
+  .bar {height: 66px}
+  .brand span,.github::before {display:none}
+  .brand img {width: 33px}
+  nav {gap: 22px; font-size: 14px}
+  .hero {display: block; padding: 40px 0 30px}
+  .hero-art {width: min(100%,445px); margin: 26px auto 0}
+  .bio p {font-size: 16px; max-width: none}
+  h1 {font-size: clamp(48px,14vw,68px)}
+  .projects {grid-template-columns: 1fr; gap: 36px}
+  .project img {margin-bottom: 14px}
+  .project h3 {font-size: 19px}
+  .project p {margin: 5px 0 8px}
+  .block {padding: 30px 0 38px}
+  .heading {margin-bottom: 21px; flex-wrap: wrap; gap: 10px}
+  .heading a {font-size: 13px; gap: 3px}
+  h2 {font-size: clamp(24px,6.6vw,32px)}
+  .post {display:grid; grid-template-columns: 1fr auto; gap: 6px; padding: 18px 0}
+  .post::after {grid-area: 1 / 2 / 3 / 3}
+  .post h3 {font-size: 18px}
+  article {font-size: 18px; margin-top: 32px}
+  table,figcaption {font-size: 13px}
+}
+@media (max-width:370px) {
+  nav {gap: 14px}
+  .heading {display: grid}
+  .contact {font-size: 15px}
+}

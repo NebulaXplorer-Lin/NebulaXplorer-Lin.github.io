@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>How to recommend friends in two hops — Zhehan Lin</title>
+  <meta name="author" content="Zhehan Lin">
+  <meta name="description" content="A worked example of two-hop friend recommendations in Buongiorno, a JavaFX group project.">
+  <link rel="canonical" href="https://nebulaxplorer-lin.github.io/friends.html">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="index.html" aria-label="Zhehan Lin home"><img src="assets/mark.svg" alt="" width="38" height="38"> <span>Zhehan Lin</span></a>
+      <nav aria-label="Main">
+        <a href="index.html#about">About</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#blog" aria-current="location">Blog</a>
+        <a class="github" href="https://github.com/NebulaXplorer-Lin" aria-label="GitHub profile"><svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.23c-3.34.73-4.04-1.42-4.04-1.42-.54-1.4-1.33-1.77-1.33-1.77-1.09-.74.08-.73.08-.73 1.21.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49.99.1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.94 0-1.31.47-2.39 1.24-3.23-.13-.31-.54-1.53.12-3.18 0 0 1.01-.32 3.3 1.23A11.57 11.57 0 0 1 12 6.26c1.02 0 2.04.14 3 .41 2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.25 2.87.12 3.18a4.61 4.61 0 0 1 1.24 3.23c0 4.62-2.81 5.63-5.49 5.93.43.37.82 1.1.82 2.22v3.31c0 .32.22.69.83.58A12 12 0 0 0 12 .5Z"/></svg></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <article>
+      <a href="index.html#blog">← All posts</a>
+      <h1>How to recommend friends in two hops</h1>
+      <div class="byline">Zhehan Lin · <time datetime="2026-12-29">December 29, 2026</time> · Graph Algorithms</div>
+      <p>Suppose Alice is friends with Ben and Cara. Both know Dana, and Cara also knows Eli. Who should Alice see first in a list of suggested friends?</p>
+      <p>Dana seems like the obvious choice. There are two paths from Alice to Dana, each passing through one friend. In <a href="https://github.com/NebulaXplorer-Lin/buongiorno">Buongiorno</a>, a JavaFX group project, those paths give us a starting score. A shared hometown can change the order.</p>
+      <h2>Walk the neighborhood</h2>
+      <p>Each user has a set of friend IDs. Adding a friendship between Alice and Ben puts Ben in Alice’s set and Alice in Ben’s. That second entry matters when walking the graph. Following Alice’s friends back to their friends can lead straight back to Alice.</p>
+      <p>Start with Ben’s set and then visit Cara’s. Skip Alice and anyone she already knows. For each remaining ID, increment a counter in a map. Dana appears in both sets and gets two points. Eli appears in one and gets one point.</p>
+      <h2>Score each person once</h2>
+      <p>Buongiorno adds two points for a shared hometown and two for a shared workplace. Suppose Alice and Eli grew up in the same town, and neither candidate shares Alice’s workplace.</p>
+      <figure>
+        <table aria-label="Example recommendation scores">
+          <thead><tr><th scope="col">Candidate</th><th scope="col">Mutual friends</th><th scope="col">Hometown</th><th scope="col">Total</th></tr></thead>
+          <tbody>
+            <tr><td>Eli</td><td>1</td><td>+2</td><td>3</td></tr>
+            <tr><td>Dana</td><td>2</td><td>0</td><td>2</td></tr>
+          </tbody>
+        </table>
+        <figcaption>An example with fictional users. Ties are resolved by user ID.</figcaption>
+      </figure>
+      <p>Eli moves ahead. The interesting design choice here is when to add the bonus. If Dana also shared Alice’s hometown, she should get four points. Awarding the hometown bonus on each path would give her six. Finishing the mutual friend count first makes it easy to apply each bonus exactly once.</p>
+      <h2>Who gets left out?</h2>
+      <p>The work of finding candidates grows with the total length of the friend lists we visit. That can be much smaller than the whole network. It also sets a hard limit on discovery. Someone who shares both Alice’s hometown and workplace never makes the list without a mutual friend.</p>
+      <p>For a new account with no friends, I’d offer a separate search by hometown or workplace. That gives a user a way to make a first connection while keeping the reason for each suggestion clear.</p>
+      <p><a href="https://github.com/NebulaXplorer-Lin/buongiorno#friend-recommendation-algorithm">Recommendation rules and source code</a></p>
+      <a class="next" href="bounce.html">Read next → What three training runs tell us about bounce detection</a>
+    </article>
+  </main>
+  <footer class="wrap"><span>© 2026 Zhehan Lin</span><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
